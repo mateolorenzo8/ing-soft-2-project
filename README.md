@@ -1,4 +1,5 @@
 # Proyecto de Aseguramiento de Calidad (QA)
+Integrantes: Cesana, Pedro - Lorenzo, Mateo - Rossa, Tomas
 
 Bienvenido al proyecto de aseguramiento de calidad. Este repositorio contiene la documentación, casos de prueba, registros de ejecución y reportes de bugs para garantizar la calidad del software.
 
